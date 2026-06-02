@@ -1,0 +1,128 @@
+[{
+  "_id": {
+    "$oid": "682862cb29fa009916a2698f"
+  },
+  "name": "John Doe",
+  "contact": {
+    "email": "john.doe@email.com",
+    "phone": "+1-234-567-890"
+  },
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "FastAPI"
+  ],
+  "experience": [
+    {
+      "company": "TechCorp",
+      "role": "Software Engineer",
+      "duration": "3 years"
+    },
+    {
+      "company": "CyberSecure Ltd",
+      "role": "Security Analyst",
+      "duration": "2 years"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Computer Science",
+      "institution": "MIT",
+      "year": "2018"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect"
+  ]
+},
+{
+  "_id": {
+    "$oid": "682865b929fa009916a26990"
+  },
+  "name": "Devi Matta",
+  "contact": {
+    "phone": "+91-9494435875",
+    "email": "devireddymatta@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/devireddymatta",
+    "github": "https://github.com/devireddymatta"
+  },
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science Engineering - Cyber Security",
+      "institution": "Shri Vishnu Engineering College for Women, Bhimavaram, India",
+      "cgpa": "8.16",
+      "years": "2022–2026"
+    },
+    {
+      "degree": "Intermediate in M.P.C",
+      "institution": "Vagdevi Junior College, Kadiyam, India",
+      "percentage": "81%",
+      "years": "2020–2022"
+    }
+  ],
+  "skills": {
+    "programming_languages": [
+      "Python",
+      "C"
+    ],
+    "frontend_technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React JS"
+    ],
+    "backend_technologies": [
+      "MySQL",
+      "PHP"
+    ],
+    "tools_and_frameworks": [
+      "Visual Studio Code",
+      "R Studio",
+      "LaTeX",
+      "Git"
+    ]
+  },
+  "coursework": [
+    "Data Structures and Algorithms",
+    "Operating Systems",
+    "Database Management System",
+    "Computer Networks",
+    "Object Oriented Programming",
+    "Machine Learning"
+  ],
+  "projects": [
+    {
+      "title": "Tourism Explorer",
+      "description": "Designed a platform for exploring local attractions. Implemented frontend using HTML, CSS, JavaScript, and backend with PHP and MySQL. Integrated real-time updates.",
+      "link": "https://github.com/Devi4759/Tourism-Explorex"
+    },
+    {
+      "title": "Heart Disease Prediction",
+      "description": "Built an application to predict heart disease risks using ML algorithms. UI with HTML, CSS, JavaScript; backend with Flask.",
+      "link": "https://github.com/Devi4759/Heart_Disease_Prediction"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Hands-on Workshop on Ethical Hacking & Information Security",
+      "description": "Gained practical experience in ethical hacking and identifying security vulnerabilities.",
+      "date": "31-08-23 to 02-09-23"
+    },
+    {
+      "title": "Appathon Participant",
+      "description": "Collaborated to develop a mobile app prototype within 24 hours during a team competition.",
+      "date": "September 28–29, 2024"
+    }
+  ],
+  "certifications_and_achievements": [
+    "Python Course Completion (Codetantra)",
+    "Machine Learning with Python (IBM)",
+    "Ethical Hacking and Info Security (SPYPRO SECURITY SOLUTIONS)",
+    "SQL Programming Certificate (Oracle Academy)",
+    "Codechef contest rating 1400+ (DIV3)"
+  ],
+  "workshops": [
+    "Ethical Hacking and Info Security (SPYPRO SECURITY SOLUTIONS)",
+    "Python with Machine Learning (PURPLE TECHNOLOGIES)"
+  ]
+}]

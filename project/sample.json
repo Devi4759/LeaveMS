@@ -1,0 +1,28 @@
+{
+  "name": "John Doe",
+  "contact": {
+    "email": "john.doe@email.com",
+    "phone": "+1-234-567-890"
+  },
+  "skills": ["Python", "Machine Learning", "FastAPI"],
+  "experience": [
+    {
+      "company": "TechCorp",
+      "role": "Software Engineer",
+      "duration": "3 years"
+    },
+    {
+      "company": "CyberSecure Ltd",
+      "role": "Security Analyst",
+      "duration": "2 years"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Computer Science",
+      "institution": "MIT",
+      "year": "2018"
+    }
+  ],
+  "certifications": ["AWS Certified Solutions Architect"]
+}
